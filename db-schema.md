@@ -13,11 +13,12 @@ Table Users {
 Table Rides {
   id int [pk, increment]
   userId int
-  city carchar
+  location varchar
   name varchar
+  description text
   price decimal
   speed int
-  distance int
+  travelType varchar
   createdAt timestamp
   updatedAt timestamp
 }
