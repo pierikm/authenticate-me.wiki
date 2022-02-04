@@ -1,6 +1,7 @@
 [dbdiagram layout](https://dbdiagram.io/d/61fd7fc485022f4ee53f4062)
 
-```Table Users {
+```
+Table Users {
   id int [pk, increment]
   username varchar
   email varchar
@@ -53,4 +54,5 @@ Ref: Reviews.userId > Users.id
 Ref: Bookings.userId > Users.id
 Ref: Images.rideId > Rides.id
 Ref: Bookings.rideId - Rides.id
-Ref: Reviews.rideId > Rides.id```
+Ref: Reviews.rideId > Rides.id
+```
